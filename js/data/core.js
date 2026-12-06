@@ -12,14 +12,26 @@ window.MATIERES = [
       { name: 'Propriété', fem: 'Propriété', line: 'Propriétaire : il est à toi.' }
     ],
     titles: ['Détentrice précaire', 'Possesseure', 'Possesseure de bonne foi', 'Usucapante', 'Propriétaire', 'Propriétaire exclusive', 'Notaire', 'Magistrate', 'Conseillère à la Cour de cassation', 'Doyenne de la faculté'],
-    parts: [['Introduction · Les notions de base', [['Biens, droits réels, patrimoine', ['c0']]]], ['Partie 1 · Les relations aux biens : propriété et possession', [['Titre 1 · La propriété', ['c1', 'c2']], ['Titre 2 · La possession', ['c3', 'c4']]]], ['Partie 2 · Les modalités de relation de propriété aux biens', [['Titre 1 · La propriété individuelle', ['c5']]]]],
+    parts: [
+      ['Introduction · Les notions de base', [['Biens, droits réels, patrimoine', ['c0']]]],
+      ['Partie 1 · Les relations aux biens : propriété et possession', [['Titre 1 · La propriété', ['c1', 'c6']], ['Titre 2 · La possession', ['c3', 'c4']]]],
+      ['Partie 2 · Les modalités de relation de propriété aux biens', [['Titre 1 · La propriété individuelle', ['c5', 'c2', 'c7']], ['Titre 2 · La propriété démembrée', ['c8', 'c9', 'c10']], ['Titre 3 · La propriété collective', ['c11', 'c12', 'c13']]]]
+    ],
     chapters: [
       {id:'c0', n:0, part:'Introduction', title:'Introduction : biens, droits et patrimoine', short:'Introduction', blurb:'chose et bien, réel et personnel, meubles et immeubles, patrimoine', col:'#D9BF8C', src:'fiche_intro'},
       {id:'c1', n:1, part:'Partie 1 · Titre 1', title:'Les attributs du droit de propriété', short:'Attributs', blurb:'usus, fructus, abusus et libre transmissibilité', col:'#F2A6A0', src:'chapitre_1'},
-      {id:'c2', n:2, part:'Partie 1 · Titre 1', title:'La portée du droit de propriété', short:'Portée', blurb:'dessus, dessous, eaux et accession', col:'#F3CE72', src:'chapitre_2_1'},
+      {id:'c6', n:2, part:'Partie 1 · Titre 1', title:'Les caractères du droit de propriété', short:'Caractères', blurb:'exclusif, absolu, perpétuel ; abandon et déguerpissement', col:'#E9A6D2', src:'(5)-(7) Julia'},
       {id:'c3', n:3, part:'Partie 1 · Titre 2', title:'La notion de possession', short:'Possession', blurb:'corpus, animus, vices et bonne foi', col:'#B9A6EB', src:'chapitre_1_1'},
       {id:'c4', n:4, part:'Partie 1 · Titre 2', title:'Le régime juridique de la possession', short:'Régime', blurb:'acquisition, perte et effets', col:'#9ED08A', src:'chapitre_2'},
-      {id:'c5', n:5, part:'Partie 2 · Titre 1', title:"L'acquisition du droit de propriété", short:'Acquisition', blurb:'acte, occupation, usucapion et art. 2276', col:'#8CC6EC', src:'chapitre_1_2'}
+      {id:'c5', n:5, part:'Partie 2 · Titre 1', title:"L'acquisition du droit de propriété", short:'Acquisition', blurb:'acte, occupation, usucapion et art. 2276', col:'#8CC6EC', src:'chapitre_1_2'},
+      {id:'c2', n:6, part:'Partie 2 · Titre 1', title:'La portée du droit de propriété', short:'Portée', blurb:'assiette, accession, art. 555, servitudes légales, troubles du voisinage', col:'#F3CE72', src:'chapitre_2_1'},
+      {id:'c7', n:7, part:'Partie 2 · Titre 1', title:'La défense du droit de propriété', short:'Défense', blurb:'expropriation, bornage, revendication, impenses, preuve', col:'#F5B38A', src:'(12)-(13) Julia'},
+      {id:'c8', n:8, part:'Partie 2 · Titre 2', title:"L'usufruit", short:'Usufruit', blurb:'usufruitier et nu-propriétaire, baux, charges, extinction', col:'#A9DCD0', src:'(13)-(14) Julia'},
+      {id:'c9', n:9, part:'Partie 2 · Titre 2', title:'Les servitudes', short:'Servitudes', blurb:'fonds dominant et servant, établissement, fixité, extinction', col:'#D8CF7E', src:'(14)-(16) Julia'},
+      {id:'c10', n:10, part:'Partie 2 · Titre 2', title:'Emphytéose et droit de superficie', short:'Superficie', blurb:'bail emphytéotique, concession, bail à construction, volumes', col:'#C9B3E6', src:'(16) Julia'},
+      {id:'c11', n:11, part:'Partie 2 · Titre 3', title:"L'indivision", short:'Indivision', blurb:'masse indivise, préemption, unanimité et 2/3, convention', col:'#9FD3B5', src:'(16)-(18) Julia'},
+      {id:'c12', n:12, part:'Partie 2 · Titre 3', title:'La copropriété', short:'Copropriété', blurb:'lot, règlement, syndicat, AG, syndic, charges', col:'#F0B5A8', src:'(18)-(19) Julia'},
+      {id:'c13', n:13, part:'Partie 2 · Titre 3', title:'La mitoyenneté', short:'Mitoyenneté', blurb:'murs et fossés, convention, prescription, cession forcée', col:'#9BB8E8', src:'(19) Julia'}
     ]
   },
   {

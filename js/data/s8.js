@@ -35,6 +35,7 @@ fiche: [
   ['Entre associés', '**Conjointement**, à proportion de la part au capital à la date d\'**exigibilité**', '**Solidairement**']
 ]],
 ['def', 'Vaines poursuites', `Le créancier doit avoir obtenu **en justice** contre la société une décision **définitive** (non frappée d'appel) restée **inexécutée** ; une simple mise en demeure ne suffit pas.`],
+['p', `L'**appel** est **suspensif** : tant qu'il est pendant, la décision n'est pas définitive, sauf si le tribunal l'a assortie de l'**exécution provisoire**, qu'il faut **demander explicitement**. Cela retarde encore le moment où l'associé de société civile peut être poursuivi.`],
 ['trap', `La **mise en demeure** ne rend pas la dette exigible : elle fait courir les **intérêts moratoires**. La part de chaque associé de société civile s'apprécie à la date d'**exigibilité** de la dette.`],
 ['h3', '3. En fin de vie sociale'],
 ['p', `**La contribution aux pertes** (art. 1832) suppose des pertes, solde négatif de fin de vie sociale. Elle se traduit par le **non-remboursement des apports**, sauf dans les sociétés à **responsabilité illimitée** (société civile, SNC), où elle n'est **pas plafonnée**.`],
@@ -75,7 +76,8 @@ cards: [
  [`Que dit l'art. 1836 al. 2 ?`, `« **En aucun cas**, les engagements d'un associé ne peuvent être **augmentés** sans son consentement » : unanimité.`, `Art. 1836 C. civ.`],
  [`L'art. 1836 interdit-il de limiter les droits d'un associé à la majorité ?`, `**Non** : limiter des droits n'est pas augmenter un engagement (interprétation majoritaire).`],
  [`Définis la clause léonine.`, `Clause qui attribue à un associé **tout le profit** ou l'exonère de **toutes les pertes**, ou l'exclut de **tout profit** ou lui impose **toutes les pertes** : **réputée non écrite**.`, `Art. 1844-1 C. civ.`],
- [`L'art. 1171 peut-il s'appliquer aux statuts ?`, `Débattu : les statuts sont souvent des **contrats d'adhésion**, mais le spécial peut déroger au général.`]
+ [`L'art. 1171 peut-il s'appliquer aux statuts ?`, `Débattu : les statuts sont souvent des **contrats d'adhésion**, mais le spécial peut déroger au général.`],
+ [`L'appel contre la décision obtenue contre la société civile empêche-t-il de poursuivre les associés ?`, `Oui : l'appel est **suspensif**, sauf **exécution provisoire**, qu'il faut demander explicitement.`]
 ],
 qcm: [
  [`L'apporteur en nature doit à la société…`, `la garantie des vices cachés et d'éviction`, [`une obligation d'exclusivité`, `le versement à la bonne date`, `aucune garantie`], `Il est tenu comme un vendeur.`],

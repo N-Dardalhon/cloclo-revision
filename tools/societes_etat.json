@@ -185,21 +185,22 @@
     "(15) 24.11.2026",
     "(16) 25.11.2026"
    ],
-   "hash": "47dacc8fd656ce09",
-   "mode": "main"
+   "hash": "7b94358da91ef1d1",
+   "mode": "claude"
   },
   "s9": {
    "part": "Partie 2 · Leçon 9",
    "title": "Les pouvoirs des dirigeants",
    "short": "Dirigeants",
-   "blurb": "dirigeants légaux, plénitude de pouvoirs, capacité, compétence, représentation",
+   "blurb": "plénitude, limitations légales, délégation, art. 1156, ratification, usages",
    "col": "#D8CF7E",
    "n": 9,
    "src": [
-    "(16) 25.11.2026"
+    "(16) 25.11.2026",
+    "(17) 02.12.2026"
    ],
-   "hash": "5be3c36ce0487148",
-   "mode": "main"
+   "hash": "8d4190bfbb3513bb",
+   "mode": "claude"
   }
  }
 }
