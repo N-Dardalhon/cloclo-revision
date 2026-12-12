@@ -51,7 +51,8 @@
     [
      "Les dirigeants",
      [
-      "s9"
+      "s9",
+      "s10"
      ]
     ]
    ]
@@ -200,6 +201,20 @@
     "(17) 02.12.2026"
    ],
    "hash": "8d4190bfbb3513bb",
+   "mode": "claude"
+  },
+  "s10": {
+   "n": 10,
+   "part": "Partie 2 · Leçon 10",
+   "col": "#9BB8E8",
+   "title": "Quels sont les risques qu'encourent les dirigeants ?",
+   "short": "Risques",
+   "blurb": "révocation, responsabilité civile, abus de biens sociaux, comblement de passif",
+   "hash": "ba58819f7f43b047",
+   "src": [
+    "(18) 08.12.2026",
+    "(19) 09.12.2026"
+   ],
    "mode": "claude"
   }
  }

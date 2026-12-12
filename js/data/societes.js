@@ -24,7 +24,7 @@ window.MATIERE_SOCIETES = {
   parts: [
     ["Introduction", [["La matière et ses sources", ["s0"]]]],
     ["Partie 1 · La formation de la société", [["Qu'est-ce qu'une société ?", ["s1", "s2"]], ["Pourquoi, sous quelle forme et comment ?", ["s3", "s4", "s5"]], ["Avant l'immatriculation", ["s6"]]]],
-    ["Partie 2 · La vie de la société", [["Les associés", ["s7", "s8"]], ["Les dirigeants", ["s9"]]]]
+    ["Partie 2 · La vie de la société", [["Les associés", ["s7", "s8"]], ["Les dirigeants", ["s9", "s10"]]]]
   ],
   chapters: [
     {id:"s0", n:0, part:"Introduction", title:"Introduction : la matière et ses sources", short:"Introduction", blurb:"définition, sources normatives, jurisprudence, usages, évolutions", col:"#9BB8E8", src:["(1) 07.09.2026", "(2) 08.09.2026"]},
@@ -36,7 +36,8 @@ window.MATIERE_SOCIETES = {
     {id:"s6", n:6, part:"Partie 1 · Leçon 6", title:"Les risques de la période de formation", short:"Formation", blurb:"désengagement, actes accomplis pour la société en formation, reprise, biens", col:"#F5B38A", src:["(9) 13.10.2026", "(10) 14.10.2026", "(11) 20.10.2026", "(12) 21.10.2026"]},
     {id:"s7", n:7, part:"Partie 2 · Leçon 7", title:"Les droits des associés", short:"Droits", blurb:"rester associé, information, vote, abus de majorité, dividendes, retrait", col:"#E9A6D2", src:["(12) 21.10.2026", "(13) 10.11.2026", "(14) 18.11.2026"]},
     {id:"s8", n:8, part:"Partie 2 · Leçon 8", title:"Les devoirs des associés", short:"Devoirs", blurb:"libération et garantie des apports, obligation aux dettes, clauses léonines", col:"#A9DCD0", src:["(15) 24.11.2026", "(16) 25.11.2026"]},
-    {id:"s9", n:9, part:"Partie 2 · Leçon 9", title:"Les pouvoirs des dirigeants", short:"Dirigeants", blurb:"plénitude, limitations légales, délégation, art. 1156, ratification, usages", col:"#D8CF7E", src:["(16) 25.11.2026", "(17) 02.12.2026"]}
+    {id:"s9", n:9, part:"Partie 2 · Leçon 9", title:"Les pouvoirs des dirigeants", short:"Dirigeants", blurb:"plénitude, limitations légales, délégation, art. 1156, ratification, usages", col:"#D8CF7E", src:["(16) 25.11.2026", "(17) 02.12.2026"]},
+    {id:"s10", n:10, part:"Partie 2 · Leçon 10", title:"Quels sont les risques qu'encourent les dirigeants ?", short:"Risques", blurb:"révocation, responsabilité civile, abus de biens sociaux, comblement de passif", col:"#9BB8E8", src:["(18) 08.12.2026", "(19) 09.12.2026"]}
   ]
   /* chapitres:fin */
 };
